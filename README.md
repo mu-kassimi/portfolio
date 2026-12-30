@@ -1,0 +1,13 @@
+# Mustapha Kassimi — Portfolio
+
+Responsive React + Vite + Tailwind CSS portfolio. All project descriptions and original GitHub/LinkedIn profile URLs are based on the provided CV. Pipeline diagrams are conceptual, not project screenshots.
+
+## Development
+```sh
+npm install
+npm run dev
+```
+## Deployment on Vercel
+Push this directory to a repository you own, import that repository in Vercel, select Vite, and deploy. Build command: `npm run build`; output directory: `dist`. The included vercel.json configures these automatically. No environment variables or backend required.
+
+Before publishing publicly, review the included CV and contact information for details you wish to share. Update project links only when actual repositories are available.
