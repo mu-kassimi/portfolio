@@ -1,6 +1,6 @@
 # Mustapha Kassimi — Portfolio
 
-Responsive React + Vite + Tailwind CSS portfolio. All project descriptions and original GitHub/LinkedIn profile URLs are based on the provided CV. Pipeline diagrams are conceptual, not project screenshots.
+Responsive React + Vite + Tailwind CSS portfolio. The six original project descriptions and GitHub/LinkedIn profile URLs are based on the provided CV. Two ongoing Master’s projects are marked In Progress; future work is explicitly distinguished from completed work. Pipeline diagrams are conceptual, not project screenshots.
 
 ## Development
 ```sh
